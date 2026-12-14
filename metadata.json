@@ -1,0 +1,6 @@
+{
+  "name": "Calibrated Probability Scoring",
+  "description": "Interactive machine learning workbench for training classification models, applying Platt scaling and isotonic regression, and evaluating calibration with reliability diagrams and ECE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
